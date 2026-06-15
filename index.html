@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Chaudhary | Portfolio</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">&lt;Prince /&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" title="Toggle Day/Night Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-code"></i> BTech CSE (AI/ML) | 3rd Year
+            </div>
+            <h1>
+                Hi, I'm <span class="gradient-text">Prince Chaudhary</span>
+            </h1>
+            <p>
+                I'm a passionate <span class="typing-text" id="typing"></span>
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> View My Work
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-paper-plane"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+        <div class="cube-container">
+            <div class="cube">
+                <div class="cube-face">AI</div>
+                <div class="cube-face">ML</div>
+                <div class="cube-face">WEB</div>
+                <div class="cube-face">CODE</div>
+                <div class="cube-face">&lt;/&gt;</div>
+                <div class="cube-face">DEV</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+        <div class="about-grid">
+            <div class="about-image reveal">
+                <div class="about-image-frame">
+                    <div class="about-image-inner">
+                        <i class="fas fa-user-astronaut"></i>
+                        <h3>Prince Chaudhary</h3>
+                        <p>CSE (AI/ML) Student</p>
+                        <p>KCC Institute of Technology</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content reveal">
+                <h3>Building the Future with Code & AI</h3>
+                <p>
+                    I'm Prince Chaudhary, a dedicated 3rd-year BTech student specializing in Computer Science 
+                    with Artificial Intelligence and Machine Learning at KCC Institute of Technology and Management. 
+                    My journey in tech is driven by a passion for creating intelligent solutions and stunning web experiences.
+                </p>
+                <p>
+                    With a strong foundation in programming languages like Python, C, and C++, combined with modern 
+                    web technologies including HTML, CSS, JavaScript, and Bootstrap, I bridge the gap between 
+                    cutting-edge AI research and practical software development.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <p>LEARN</p>
+                    </div>
+                    <div class="stat-card">
+                        <p>Build</p>
+                    </div>
+                    <div class="stat-card">
+                       <p>REPEAT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title reveal">Technical <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skills-grid">
+                <!-- Programming -->
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-code"></i> Programming</h3>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>C Programming</span><span>75%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>C++</span><span>80%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>Data Structures & Algorithms</span><span>65%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="65"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>Object-Oriented Programming</span><span>70%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-globe"></i> Web Development</h3>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>HTML5 / CSS3</span><span>95%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="95"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>JavaScript (ES6+)</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>Bootstrap 5</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>Responsive Design</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                    </div>
+                </div>
+
+                <!-- Database & Tools -->
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-database"></i> Database & Tools</h3>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>MySQL</span><span>80%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>Microsoft Excel</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>Git & GitHub</span><span>75%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header"><span>VS Code</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="section-title reveal">My <span>Education</span></h2>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <h3>BTech - CSE (AI/ML)</h3>
+                    <div class="year">2024 - 2028</div>
+                    <p>KCC Institute of Technology and Management, Greater Noida</p>
+                    <span class="grade">CGPA: 8.06 / 10</span>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <h3>Senior Secondary (12th Grade)</h3>
+                    <div class="year">Completed</div>
+                    <p>Central Board of Secondary Education (CBSE)</p>
+                    <span class="grade">Score: 86%</span>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <h3>Secondary (10th Grade)</h3>
+                    <div class="year">Completed</div>
+                    <p>Central Board of Secondary Education (CBSE)</p>
+                    <span class="grade">Score: 90%</span>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+        <div class="projects-grid">
+            <!-- AI Chatbot -->
+            <div class="project-card reveal">
+                <div class="project-image">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="project-info">
+                    <h3>AI Chatbot Website</h3>
+                    <p>An AI-powered chatbot application built using HTML, CSS, JavaScript, and Node.js. The project features a clean and responsive user interface, real-time AI-generated responses and automatic chat scrolling for a seamless conversational experience.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML5</span>
+                        <span class="project-tag">CSS3</span>
+                        <span class="project-tag">JavaScript</span>
+                        <span class="project-tag">AI/ML</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://chat-bot2-0iey.onrender.com" target="_blank" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="http://github.com/Choudharee07/Chat_bot2" target="_blank" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E-Commerce -->
+            <div class="project-card reveal">
+                <div class="project-image">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <div class="project-info">
+                    <h3>E-Commerce Website Frontend</h3>
+                    <p>A modern e-commerce frontend with product cards, shopping cart functionality, category filtering, search bar, responsive grid layout, and smooth page transitions for an engaging shopping experience.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML5</span>
+                        <span class="project-tag">CSS3</span>
+                        <span class="project-tag">JavaScript</span>
+                        <span class="project-tag">Bootstrap</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://e-commerce-sable-beta-49.vercel.app" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/Choudharee07/E-commerce" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weather App -->
+            <div class="project-card reveal">
+                <div class="project-image">
+                    <i class="fas fa-cloud-sun"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Weather App</h3>
+                    <p>A real-time weather application with API integration, dynamic backgrounds based on weather conditions, 5-day forecast display, temperature unit toggle, and location-based weather detection.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML5</span>
+                        <span class="project-tag">CSS3</span>
+                        <span class="project-tag">JavaScript</span>
+                        <span class="project-tag">Weather API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://project-j71ph.vercel.app" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/Choudharee07/Weather-" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+        <div class="contact-container">
+            <div class="contact-grid">
+                <div class="contact-card reveal">
+                    <i class="fas fa-envelope"></i>
+                    <h4>Email</h4>
+                    <a href="mailto:prince.jatt243@gmail.com" target="_blank">prince.jatt243@gmail</a>
+                </div>
+                <div class="contact-card reveal">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Location</h4>
+                    <p>Greater Noida, UP, India</p>
+                </div>
+                <div class="contact-card reveal">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h4>University</h4>
+                    <p>Dr. A.P.J. Abdul Kalam Technical University</p>
+                </div>
+            </div>
+            <div class="social-links reveal">
+                <a href="https://github.com/choudharee07" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/prince-chaudhary-b9365432a?utm_source=share_via&utm_content=profile&utm_medium=member_android" title="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://leetcode.com/u/Prince_jaat1442/" title="LeetCode" target="_blank"><i class="fas fa-code"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed & Built with <i class="fas fa-heart" style="color: var(--secondary);"></i> by Prince Chaudhary | &copy; 2026 All Rights Reserved</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
